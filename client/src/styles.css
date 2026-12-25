@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.5 Verdana,sans-serif;background:#eef4f3;color:#12302f}
+main{max-width:640px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center}
+ul{list-style:none;padding:0}
+.card{display:flex;gap:16px;background:#fff;padding:16px;margin:12px 0;border-left:10px solid #5b7c99;border-radius:6px}
+.card time{font-size:1.6rem;font-weight:bold}
+.card h3,.card p{margin:0 0 4px}
+.due-now{border-color:#e08a00;background:#fff4d6}
+.missed{border-color:#b3261e}
+.taken{border-color:#2e7d4f}
+button,.button{font:inherit;background:#0b6663;color:#fff;border:0;border-radius:6px;padding:8px 14px;margin:4px 10px 4px 0;display:inline-block;text-decoration:none;cursor:pointer}
+.plain{background:none;color:#0b6663;text-decoration:underline}
+a{color:#0b6663}
+a.button{color:#fff}
+label{display:block;margin-bottom:12px}
+input{display:block;width:100%;font:inherit;padding:8px;border:1px solid #789;border-radius:6px}
+.error{color:#b3261e}
